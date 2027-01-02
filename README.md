@@ -1,6 +1,6 @@
-### Hey, I'm maddoughlynx64 👋
+### Hey, I'm Leo Kusuma 👋
 
-Building software that stays simple, readable, and easy to maintain — one commit at a time. Based in Surabaya.
+Building software that stays simple, readable, and easy to maintain — one commit at a time. Based in Surabaya, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Building software that stays simple, readable, and easy to maintain — one comm
         <li>🌍 Based in Surabaya</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/OCaml-b45309?style=for-the-badge&logo=ocaml&logoColor=white" alt="OCaml" />
-        <img src="https://img.shields.io/badge/Dune-b45309?style=for-the-badge&logoColor=white" alt="Dune" />
-        <img src="https://img.shields.io/badge/Dream-b45309?style=for-the-badge&logoColor=white" alt="Dream" />
-        <img src="https://img.shields.io/badge/Lwt-b45309?style=for-the-badge&logoColor=white" alt="Lwt" />
+        <img src="https://img.shields.io/badge/OCaml-3edfde?style=for-the-badge&logo=ocaml&logoColor=white" alt="OCaml" />
+        <img src="https://img.shields.io/badge/Dune-3edfde?style=for-the-badge&logoColor=white" alt="Dune" />
+        <img src="https://img.shields.io/badge/Dream-3edfde?style=for-the-badge&logoColor=white" alt="Dream" />
+        <img src="https://img.shields.io/badge/Lwt-3edfde?style=for-the-badge&logoColor=white" alt="Lwt" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Building software that stays simple, readable, and easy to maintain — one comm
 
 **Currently**
 
-- 🛠️ rebuilding a tool nobody asked for
-- 📚 reading source instead of docs
-- ☕ too many tabs, one window
+- 🍜 hunting for the best noodles nearby
+- 🧊 freezing scope so it ships
+- 🍵 refilling the glass
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/maddoughlynx64?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/maddoughlynx64"><img src="https://img.shields.io/badge/GitHub-@maddoughlynx64-b45309?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/maddoughlynx64"><img src="https://img.shields.io/badge/GitHub-@maddoughlynx64-3edfde?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Thanks for stopping by — always happy to pair on something concrete.</sub>
